@@ -1,0 +1,12 @@
+,video_name,rep_index,verdict,failed_rules,source_file
+count,40,40.0,40,21,40
+unique,15,,2,7,1
+top,new3.mp4,,BAD,C1,Dataset_Curated\test\groundtruth_test.csv
+freq,5,,21,6,40
+mean,,2.1,,,
+std,,1.1723305738395526,,,
+min,,0.0,,,
+25%,,1.0,,,
+50%,,2.0,,,
+75%,,3.0,,,
+max,,5.0,,,

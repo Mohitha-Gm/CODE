@@ -1,0 +1,10 @@
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+
+Dataset_Curated/
+Dataset_Curated.zip
+Inference_Videos.zip

@@ -1,0 +1,161 @@
+video_name,rep_index,verdict,failed_rules
+IMG_3552.mp4,1,GOOD,
+IMG_3552.mp4,2,GOOD,
+IMG_3555.mp4,1,GOOD,
+IMG_3555.mp4,2,GOOD,
+IMG_3555.mp4,3,GOOD,
+IMG_3556.mp4,1,GOOD,
+IMG_3556.mp4,2,GOOD,
+IMG_3556.mp4,3,GOOD,
+IMG_3562.mp4,1,GOOD,
+IMG_3562.mp4,2,GOOD,
+IMG_3563.mp4,1,BAD,"C1,C4"
+IMG_3563.mp4,2,BAD,"C1,C4"
+IMG_3564.mp4,1,GOOD,
+IMG_3564.mp4,2,BAD,"C1,C4"
+IMG_3565.mp4,1,GOOD,
+IMG_3565.mp4,2,GOOD,
+IMG_3565.mp4,3,GOOD,
+IMG_3566.mp4,1,GOOD,
+IMG_3566.mp4,2,GOOD,
+IMG_3566.mp4,3,GOOD,
+push-up_1.mp4,1,GOOD,
+push-up_1.mp4,2,GOOD,
+push-up_11.mp4,1,GOOD,
+push-up_11.mp4,2,GOOD,
+push-up_11.mp4,3,GOOD,
+push-up_12.mp4,1,GOOD,
+push-up_12.mp4,2,GOOD,
+push-up_12.mp4,3,GOOD,
+push-up_17.mp4,1,BAD,"C1,C4"
+push-up_19.mp4,1,GOOD,
+push-up_19.mp4,2,GOOD,
+push-up_2.mp4,1,GOOD,
+push-up_2.mp4,2,GOOD,
+push-up_2.mp4,3,GOOD,
+push-up_21.mp4,1,GOOD,
+push-up_22.mp4,1,GOOD,
+push-up_23.mp4,1,GOOD,
+push-up_24.mp4,1,GOOD,
+push-up_25.mp4,1,BAD,"C1,C4"
+push-up_26.mp4,1,GOOD,
+push-up_26.mp4,2,GOOD,
+push-up_26.mp4,3,GOOD,
+push-up_28.mp4,1,GOOD,
+push-up_28.mp4,2,GOOD,
+push-up_28.mp4,3,GOOD,
+push-up_29.mp4,1,GOOD,
+push-up_29.mp4,2,GOOD,
+push-up_29.mp4,3,GOOD,
+push-up_29.mp4,4,GOOD,
+push-up_29.mp4,5,GOOD,
+new4.mp4,1,BAD,"C1,C4,C7"
+new4.mp4,2,BAD,"C1,C4"
+new4.mp4,3,BAD,"C4,C6"
+new4.mp4,4,BAD,"C4,C6"
+new5.mp4,1,BAD,"C4,C6"
+new5.mp4,2,BAD,"C4,C6"
+new5.mp4,3,BAD,"C4,C6"
+new5.mp4,4,BAD,"C4,C6"
+new5.mp4,5,BAD,"C4,C6"
+new5.mp4,6,BAD,"C4,C6"
+new5.mp4,7,BAD,"C4,C6"
+new5.mp4,8,BAD,"C4,C6"
+new5.mp4,9,BAD,"C4,C6"
+1.mp4,1,BAD,"C1,C4"
+1.mp4,2,BAD,"C1,C4,C6"
+10.mp4,1,BAD,"C4,C6"
+11.mp4,1,BAD,"C4,C6"
+12.mp4,1,BAD,C4
+13.mp4,1,BAD,"C4,C6"
+14.mp4,1,BAD,"C1,C4,C6"
+15.mp4,1,BAD,"C1,C4"
+16.mp4,1,BAD,C4
+17.mp4,1,BAD,C4
+18.mp4,1,BAD,"C4,C6"
+19.mp4,1,BAD,"C1,C4,C6"
+2.mp4,1,BAD,"C4,C6"
+20.mp4,1,BAD,"C1,C4"
+21.mp4,1,BAD,C4
+22.mp4,1,BAD,C4
+22.mp4,2,BAD,C4
+3.mp4,1,BAD,"C4,C6"
+4.mp4,1,BAD,"C4,C6"
+5.mp4,1,BAD,C4
+6.mp4,1,BAD,"C1,C4"
+7.mp4,1,BAD,"C1,C4,C7"
+8.mp4,1,BAD,"C4,C6"
+9.mp4,1,BAD,C4
+Copy of push up 104.mp4,1,BAD,"C1,C4,C6"
+Copy of push up 105.mp4,1,BAD,"C1,C4"
+Copy of push up 107.mp4,1,BAD,"C1,C6,C7"
+Copy of push up 108.mp4,1,BAD,"C1,C4,C6"
+Copy of push up 110.mp4,1,BAD,"C1,C4,C6"
+Copy of push up 149.mp4,1,BAD,"C1,C4,C6"
+Copy of push up 150.mp4,1,BAD,"C1,C4,C7"
+Copy of push up 151.mp4,1,BAD,"C1,C4,C7"
+Copy of push up 152.mp4,1,BAD,"C1,C4,C7"
+Copy of push up 153.mp4,1,BAD,"C1,C4,C6,C7"
+Copy of push up 155.mp4,1,BAD,"C1,C4,C6,C7"
+Copy of push up 156.mp4,1,BAD,"C1,C4,C7"
+Copy of push up 166.mp4,1,BAD,C4
+Copy of push up 167.mp4,1,BAD,"C1,C4,C7"
+Copy of push up 168.mp4,1,BAD,"C4,C6,C7"
+Copy of push up 171.mp4,1,BAD,"C4,C6"
+Copy of push up 198.mp4,1,BAD,C6
+Copy of push up 37.mp4,1,BAD,C6
+Copy of push up 42.mp4,1,BAD,C6
+Copy of push up 44.mp4,1,BAD,C4
+Copy of push up 46.mp4,1,BAD,C4
+Copy of push up 55.mp4,1,BAD,C6
+Copy of push up 81.mp4,1,BAD,"C1,C4,C6,C7"
+Copy of push up 1.mp4,1,GOOD,
+Copy of push up 100.mp4,1,GOOD,
+Copy of push up 101.mp4,1,GOOD,
+Copy of push up 102.mp4,1,GOOD,
+Copy of push up 113.mp4,1,GOOD,
+Copy of push up 114.mp4,1,GOOD,
+Copy of push up 115.mp4,1,GOOD,
+Copy of push up 116.mp4,1,GOOD,
+Copy of push up 127.mp4,1,GOOD,
+Copy of push up 129.mp4,1,GOOD,
+Copy of push up 131.mp4,1,GOOD,
+Copy of push up 132.mp4,1,GOOD,
+Copy of push up 133.mp4,1,GOOD,
+Copy of push up 134.mp4,1,GOOD,
+Copy of push up 135.mp4,1,GOOD,
+Copy of push up 136.mp4,1,GOOD,
+Copy of push up 137.mp4,1,GOOD,
+Copy of push up 138.mp4,1,GOOD,
+Copy of push up 140.mp4,1,GOOD,
+Copy of push up 141.mp4,1,GOOD,
+Copy of push up 142.mp4,1,GOOD,
+Copy of push up 144.mp4,1,GOOD,
+Copy of push up 146.mp4,1,GOOD,
+Copy of push up 147.mp4,1,GOOD,
+Copy of push up 148.mp4,1,GOOD,
+Copy of push up 162.mp4,1,GOOD,
+Copy of push up 163.mp4,1,GOOD,
+Copy of push up 164.mp4,1,GOOD,
+Copy of push up 165.mp4,1,GOOD,
+Copy of push up 173.mp4,1,GOOD,
+Copy of push up 174.mp4,1,GOOD,
+Copy of push up 175.mp4,1,GOOD,
+Copy of push up 177.mp4,1,GOOD
+Copy of push up 178.mp4,1,GOOD
+Copy of push up 186.mp4,1,GOOD,
+Copy of push up 187.mp4,1,GOOD,
+Copy of push up 188.mp4,1,GOOD
+Copy of push up 197.mp4,1,GOOD,
+Copy of push up 2.mp4,1,GOOD,
+Copy of push up 3.mp4,1,GOOD,
+Copy of push up 4.mp4,1,GOOD,
+Copy of push up 47.mp4,1,GOOD,
+Copy of push up 5.mp4,1,GOOD,
+Copy of push up 6.mp4,1,GOOD,
+Copy of push up 7.mp4,1,GOOD,
+Copy of push up 78.mp4,1,GOOD,
+Copy of push up 79.mp4,1,GOOD,
+Copy of push up 80.mp4,1,GOOD,
+Copy of push up 83.mp4,1,GOOD,
+Copy of push up 85.mp4,1,GOOD,

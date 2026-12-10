@@ -1,0 +1,97 @@
+algorithm,video,rep,verdict,bacs
+tweak_train_good,Copy of push up 1.mp4,1,GOOD,0.5877828598022461
+tweak_train_good,Copy of push up 100.mp4,1,GOOD,0.6185556054115295
+tweak_train_good,Copy of push up 101.mp4,1,GOOD,0.6015111804008484
+tweak_train_good,Copy of push up 102.mp4,1,GOOD,0.5853112936019897
+tweak_train_good,Copy of push up 113.mp4,1,GOOD,0.6230614185333252
+tweak_train_good,Copy of push up 114.mp4,1,GOOD,0.6044867038726807
+tweak_train_good,Copy of push up 115.mp4,1,GOOD,0.5934392809867859
+tweak_train_good,Copy of push up 116.mp4,1,GOOD,0.6502373814582825
+tweak_train_good,Copy of push up 127.mp4,1,GOOD,0.5829688906669617
+tweak_train_good,Copy of push up 129.mp4,1,GOOD,0.563014030456543
+tweak_train_good,Copy of push up 131.mp4,1,GOOD,0.5876513719558716
+tweak_train_good,Copy of push up 132.mp4,1,GOOD,0.6196297407150269
+tweak_train_good,Copy of push up 133.mp4,1,GOOD,0.5937318801879883
+tweak_train_good,Copy of push up 134.mp4,1,GOOD,0.5986129641532898
+tweak_train_good,Copy of push up 135.mp4,1,GOOD,0.5849929451942444
+tweak_train_good,Copy of push up 136.mp4,1,GOOD,0.6549438238143921
+tweak_train_good,Copy of push up 137.mp4,1,GOOD,0.6390992403030396
+tweak_train_good,Copy of push up 138.mp4,1,GOOD,0.6409617066383362
+tweak_train_good,Copy of push up 140.mp4,1,GOOD,0.6304736137390137
+tweak_train_good,Copy of push up 141.mp4,1,GOOD,0.6303136944770813
+tweak_train_good,Copy of push up 142.mp4,1,GOOD,0.6432405710220337
+tweak_train_good,Copy of push up 144.mp4,1,GOOD,0.596333384513855
+tweak_train_good,Copy of push up 146.mp4,1,GOOD,0.6032577753067017
+tweak_train_good,Copy of push up 147.mp4,1,GOOD,0.6156049966812134
+tweak_train_good,Copy of push up 148.mp4,1,GOOD,0.6015291810035706
+tweak_train_good,Copy of push up 162.mp4,1,BAD,0.5524909496307373
+tweak_train_good,Copy of push up 163.mp4,1,BAD,0.5888122320175171
+tweak_train_good,Copy of push up 164.mp4,1,GOOD,0.48646414279937744
+tweak_train_good,Copy of push up 165.mp4,1,GOOD,0.4648650884628296
+tweak_train_good,Copy of push up 173.mp4,1,BAD,0.6507583856582642
+tweak_train_good,Copy of push up 174.mp4,1,BAD,0.738601803779602
+tweak_train_good,Copy of push up 175.mp4,1,BAD,0.6688819527626038
+tweak_train_good,Copy of push up 177.mp4,1,GOOD,0.687904953956604
+tweak_train_good,Copy of push up 178.mp4,1,BAD,0.7090714573860168
+tweak_train_good,Copy of push up 186.mp4,1,BAD,0.5514473915100098
+tweak_train_good,Copy of push up 187.mp4,1,BAD,0.5412986278533936
+tweak_train_good,Copy of push up 188.mp4,1,BAD,0.5499435663223267
+tweak_train_good,Copy of push up 197.mp4,1,GOOD,0.6333195567131042
+tweak_train_good,Copy of push up 2.mp4,1,GOOD,0.585245668888092
+tweak_train_good,Copy of push up 3.mp4,1,GOOD,0.5581215620040894
+tweak_train_good,Copy of push up 4.mp4,1,GOOD,0.5459433794021606
+tweak_train_good,Copy of push up 47.mp4,1,BAD,0.6696271300315857
+tweak_train_good,Copy of push up 5.mp4,1,GOOD,0.6065101027488708
+tweak_train_good,Copy of push up 6.mp4,1,GOOD,0.5639915466308594
+tweak_train_good,Copy of push up 7.mp4,1,GOOD,0.6127078533172607
+tweak_train_good,Copy of push up 78.mp4,1,GOOD,0.573405385017395
+tweak_train_good,Copy of push up 79.mp4,1,GOOD,0.580817699432373
+tweak_train_good,Copy of push up 80.mp4,1,GOOD,0.605863630771637
+tweak_train_good,Copy of push up 83.mp4,1,GOOD,0.4611273407936096
+tweak_train_good,Copy of push up 85.mp4,1,GOOD,0.46637195348739624
+tweak_train_good,IMG_3552.mp4,1,GOOD,0.6195306777954102
+tweak_train_good,IMG_3552.mp4,2,GOOD,0.6170328855514526
+tweak_train_good,IMG_3555.mp4,1,GOOD,0.5751969814300537
+tweak_train_good,IMG_3555.mp4,2,GOOD,0.5763643383979797
+tweak_train_good,IMG_3555.mp4,3,GOOD,0.6074629426002502
+tweak_train_good,IMG_3556.mp4,1,GOOD,0.6916419863700867
+tweak_train_good,IMG_3556.mp4,2,GOOD,0.6734765768051147
+tweak_train_good,IMG_3556.mp4,3,GOOD,0.6942020058631897
+tweak_train_good,IMG_3557.mp4,1,BAD,0.6493899822235107
+tweak_train_good,IMG_3557.mp4,2,BAD,0.6921277046203613
+tweak_train_good,IMG_3562.mp4,1,BAD,0.6206915378570557
+tweak_train_good,IMG_3562.mp4,2,BAD,0.6699789762496948
+tweak_train_good,IMG_3565.mp4,1,BAD,0.5142757892608643
+tweak_train_good,IMG_3565.mp4,2,BAD,0.5901972055435181
+tweak_train_good,IMG_3565.mp4,3,BAD,0.6425164937973022
+tweak_train_good,IMG_3566.mp4,1,BAD,0.5981056690216064
+tweak_train_good,IMG_3566.mp4,2,BAD,0.6577651500701904
+tweak_train_good,IMG_3566.mp4,3,BAD,0.609180748462677
+tweak_train_good,push-up_1.mp4,1,GOOD,0.7520613074302673
+tweak_train_good,push-up_1.mp4,2,GOOD,0.7200921177864075
+tweak_train_good,push-up_11.mp4,1,BAD,0.5372741222381592
+tweak_train_good,push-up_11.mp4,2,GOOD,0.5917651653289795
+tweak_train_good,push-up_12.mp4,1,GOOD,0.6024256944656372
+tweak_train_good,push-up_12.mp4,2,GOOD,0.6119936108589172
+tweak_train_good,push-up_19.mp4,1,BAD,0.5817458629608154
+tweak_train_good,push-up_19.mp4,2,BAD,0.5413652658462524
+tweak_train_good,push-up_2.mp4,1,GOOD,0.3173865079879761
+tweak_train_good,push-up_2.mp4,2,BAD,0.7568504810333252
+tweak_train_good,push-up_2.mp4,3,BAD,0.7405394315719604
+tweak_train_good,push-up_21.mp4,1,BAD,0.3332217335700989
+tweak_train_good,push-up_21.mp4,2,BAD,0.6151983737945557
+tweak_train_good,push-up_22.mp4,1,GOOD,0.6006561517715454
+tweak_train_good,push-up_23.mp4,1,GOOD,0.6735951900482178
+tweak_train_good,push-up_24.mp4,1,BAD,0.0
+tweak_train_good,push-up_24.mp4,2,GOOD,0.582789957523346
+tweak_train_good,push-up_26.mp4,1,GOOD,0.6360374689102173
+tweak_train_good,push-up_26.mp4,2,GOOD,0.6535906791687012
+tweak_train_good,push-up_26.mp4,3,GOOD,0.6410927772521973
+tweak_train_good,push-up_28.mp4,1,GOOD,0.7165493369102478
+tweak_train_good,push-up_28.mp4,2,GOOD,0.5320947170257568
+tweak_train_good,push-up_28.mp4,3,GOOD,0.5182273387908936
+tweak_train_good,push-up_29.mp4,1,GOOD,0.47376155853271484
+tweak_train_good,push-up_29.mp4,2,GOOD,0.5966942310333252
+tweak_train_good,push-up_29.mp4,3,GOOD,0.5249879360198975
+tweak_train_good,push-up_29.mp4,4,GOOD,0.5831995010375977
+tweak_train_good,push-up_29.mp4,5,GOOD,0.5902205109596252
